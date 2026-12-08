@@ -1,0 +1,499 @@
+cabal-version: 2.2
+
+-- This file has been generated from package.yaml by hpack version 0.39.1.
+--
+-- see: https://github.com/sol/hpack
+
+name:           aoc
+version:        0.1.0.0
+homepage:       https://github.com/Arthi-chaud/aoc#readme
+bug-reports:    https://github.com/Arthi-chaud/aoc/issues
+author:         Arthi-chaud
+maintainer:     Arthi-chaud
+copyright:      2026 Arthi-chaud
+license:        BSD-3-Clause
+build-type:     Simple
+
+source-repository head
+  type: git
+  location: https://github.com/Arthi-chaud/aoc
+
+library
+  other-modules:
+      Paths_aoc
+  autogen-modules:
+      Paths_aoc
+  hs-source-dirs:
+      common/
+  default-extensions:
+      BangPatterns
+      DataKinds
+      DeriveAnyClass
+      DeriveGeneric
+      DerivingStrategies
+      DuplicateRecordFields
+      FlexibleInstances
+      FlexibleContexts
+      LambdaCase
+      MultiParamTypeClasses
+      NamedFieldPuns
+      OverloadedRecordDot
+      RankNTypes
+      RecordWildCards
+      StandaloneDeriving
+      TemplateHaskell
+      TypeApplications
+      TypeFamilies
+      TypeOperators
+      TupleSections
+  ghc-options: -Wall -Wcompat -Widentities -Wincomplete-record-updates -Wincomplete-uni-patterns -Wmissing-export-lists -Wmissing-home-modules -Wpartial-fields -Wredundant-constraints -Wno-orphans
+  build-depends:
+      aeson
+    , base >=4.7 && <5
+    , containers
+    , mtl
+    , parsec
+    , vector
+  default-language: Haskell2010
+
+executable y2025d01
+  main-is: Main.hs
+  other-modules:
+      Paths_aoc
+  autogen-modules:
+      Paths_aoc
+  hs-source-dirs:
+      2025/day01
+  default-extensions:
+      BangPatterns
+      DataKinds
+      DeriveAnyClass
+      DeriveGeneric
+      DerivingStrategies
+      DuplicateRecordFields
+      FlexibleInstances
+      FlexibleContexts
+      LambdaCase
+      MultiParamTypeClasses
+      NamedFieldPuns
+      OverloadedRecordDot
+      RankNTypes
+      RecordWildCards
+      StandaloneDeriving
+      TemplateHaskell
+      TypeApplications
+      TypeFamilies
+      TypeOperators
+      TupleSections
+  ghc-options: -Wall -Wcompat -Widentities -Wincomplete-record-updates -Wincomplete-uni-patterns -Wmissing-export-lists -Wmissing-home-modules -Wpartial-fields -Wredundant-constraints -Wno-orphans -threaded -rtsopts -with-rtsopts=-N
+  build-depends:
+      aeson
+    , aoc
+    , base >=4.7 && <5
+    , containers
+    , mtl
+    , parsec
+    , vector
+  default-language: Haskell2010
+
+executable y2025d02
+  main-is: Main.hs
+  other-modules:
+      Paths_aoc
+  autogen-modules:
+      Paths_aoc
+  hs-source-dirs:
+      2025/day02
+  default-extensions:
+      BangPatterns
+      DataKinds
+      DeriveAnyClass
+      DeriveGeneric
+      DerivingStrategies
+      DuplicateRecordFields
+      FlexibleInstances
+      FlexibleContexts
+      LambdaCase
+      MultiParamTypeClasses
+      NamedFieldPuns
+      OverloadedRecordDot
+      RankNTypes
+      RecordWildCards
+      StandaloneDeriving
+      TemplateHaskell
+      TypeApplications
+      TypeFamilies
+      TypeOperators
+      TupleSections
+  ghc-options: -Wall -Wcompat -Widentities -Wincomplete-record-updates -Wincomplete-uni-patterns -Wmissing-export-lists -Wmissing-home-modules -Wpartial-fields -Wredundant-constraints -Wno-orphans -threaded -rtsopts -with-rtsopts=-N
+  build-depends:
+      aeson
+    , aoc
+    , base >=4.7 && <5
+    , containers
+    , mtl
+    , parsec
+    , vector
+  default-language: Haskell2010
+
+executable y2025d03
+  main-is: Main.hs
+  other-modules:
+      Paths_aoc
+  autogen-modules:
+      Paths_aoc
+  hs-source-dirs:
+      2025/day03
+  default-extensions:
+      BangPatterns
+      DataKinds
+      DeriveAnyClass
+      DeriveGeneric
+      DerivingStrategies
+      DuplicateRecordFields
+      FlexibleInstances
+      FlexibleContexts
+      LambdaCase
+      MultiParamTypeClasses
+      NamedFieldPuns
+      OverloadedRecordDot
+      RankNTypes
+      RecordWildCards
+      StandaloneDeriving
+      TemplateHaskell
+      TypeApplications
+      TypeFamilies
+      TypeOperators
+      TupleSections
+  ghc-options: -Wall -Wcompat -Widentities -Wincomplete-record-updates -Wincomplete-uni-patterns -Wmissing-export-lists -Wmissing-home-modules -Wpartial-fields -Wredundant-constraints -Wno-orphans -threaded -rtsopts -with-rtsopts=-N
+  build-depends:
+      aeson
+    , aoc
+    , base >=4.7 && <5
+    , containers
+    , mtl
+    , parsec
+    , vector
+  default-language: Haskell2010
+
+executable y2025d04
+  main-is: Part2.hs
+  other-modules:
+      Part1
+      Paths_aoc
+  autogen-modules:
+      Paths_aoc
+  hs-source-dirs:
+      2025/day04
+  default-extensions:
+      BangPatterns
+      DataKinds
+      DeriveAnyClass
+      DeriveGeneric
+      DerivingStrategies
+      DuplicateRecordFields
+      FlexibleInstances
+      FlexibleContexts
+      LambdaCase
+      MultiParamTypeClasses
+      NamedFieldPuns
+      OverloadedRecordDot
+      RankNTypes
+      RecordWildCards
+      StandaloneDeriving
+      TemplateHaskell
+      TypeApplications
+      TypeFamilies
+      TypeOperators
+      TupleSections
+  ghc-options: -Wall -Wcompat -Widentities -Wincomplete-record-updates -Wincomplete-uni-patterns -Wmissing-export-lists -Wmissing-home-modules -Wpartial-fields -Wredundant-constraints -Wno-orphans -threaded -rtsopts -with-rtsopts=-N
+  build-depends:
+      aeson
+    , aoc
+    , base >=4.7 && <5
+    , containers
+    , mtl
+    , parsec
+    , vector
+  default-language: Haskell2010
+
+executable y2025d05
+  main-is: Main.hs
+  other-modules:
+      Paths_aoc
+  autogen-modules:
+      Paths_aoc
+  hs-source-dirs:
+      2025/day05
+  default-extensions:
+      BangPatterns
+      DataKinds
+      DeriveAnyClass
+      DeriveGeneric
+      DerivingStrategies
+      DuplicateRecordFields
+      FlexibleInstances
+      FlexibleContexts
+      LambdaCase
+      MultiParamTypeClasses
+      NamedFieldPuns
+      OverloadedRecordDot
+      RankNTypes
+      RecordWildCards
+      StandaloneDeriving
+      TemplateHaskell
+      TypeApplications
+      TypeFamilies
+      TypeOperators
+      TupleSections
+  ghc-options: -Wall -Wcompat -Widentities -Wincomplete-record-updates -Wincomplete-uni-patterns -Wmissing-export-lists -Wmissing-home-modules -Wpartial-fields -Wredundant-constraints -Wno-orphans -threaded -rtsopts -with-rtsopts=-N
+  build-depends:
+      aeson
+    , aoc
+    , base >=4.7 && <5
+    , containers
+    , mtl
+    , parsec
+    , vector
+  default-language: Haskell2010
+
+executable y2025d06
+  main-is: Part2.hs
+  other-modules:
+      Part1
+      Paths_aoc
+  autogen-modules:
+      Paths_aoc
+  hs-source-dirs:
+      2025/day06
+  default-extensions:
+      BangPatterns
+      DataKinds
+      DeriveAnyClass
+      DeriveGeneric
+      DerivingStrategies
+      DuplicateRecordFields
+      FlexibleInstances
+      FlexibleContexts
+      LambdaCase
+      MultiParamTypeClasses
+      NamedFieldPuns
+      OverloadedRecordDot
+      RankNTypes
+      RecordWildCards
+      StandaloneDeriving
+      TemplateHaskell
+      TypeApplications
+      TypeFamilies
+      TypeOperators
+      TupleSections
+  ghc-options: -Wall -Wcompat -Widentities -Wincomplete-record-updates -Wincomplete-uni-patterns -Wmissing-export-lists -Wmissing-home-modules -Wpartial-fields -Wredundant-constraints -Wno-orphans -threaded -rtsopts -with-rtsopts=-N
+  build-depends:
+      aeson
+    , aoc
+    , base >=4.7 && <5
+    , containers
+    , mtl
+    , parsec
+    , vector
+  default-language: Haskell2010
+
+executable y2025d07
+  main-is: Main.hs
+  other-modules:
+      Paths_aoc
+  autogen-modules:
+      Paths_aoc
+  hs-source-dirs:
+      2025/day07
+  default-extensions:
+      BangPatterns
+      DataKinds
+      DeriveAnyClass
+      DeriveGeneric
+      DerivingStrategies
+      DuplicateRecordFields
+      FlexibleInstances
+      FlexibleContexts
+      LambdaCase
+      MultiParamTypeClasses
+      NamedFieldPuns
+      OverloadedRecordDot
+      RankNTypes
+      RecordWildCards
+      StandaloneDeriving
+      TemplateHaskell
+      TypeApplications
+      TypeFamilies
+      TypeOperators
+      TupleSections
+  ghc-options: -Wall -Wcompat -Widentities -Wincomplete-record-updates -Wincomplete-uni-patterns -Wmissing-export-lists -Wmissing-home-modules -Wpartial-fields -Wredundant-constraints -Wno-orphans -threaded -rtsopts -with-rtsopts=-N
+  build-depends:
+      aeson
+    , aoc
+    , base >=4.7 && <5
+    , containers
+    , mtl
+    , parsec
+    , vector
+  default-language: Haskell2010
+
+executable y2025d08
+  main-is: Main.hs
+  other-modules:
+      Paths_aoc
+  autogen-modules:
+      Paths_aoc
+  hs-source-dirs:
+      2025/day08
+  default-extensions:
+      BangPatterns
+      DataKinds
+      DeriveAnyClass
+      DeriveGeneric
+      DerivingStrategies
+      DuplicateRecordFields
+      FlexibleInstances
+      FlexibleContexts
+      LambdaCase
+      MultiParamTypeClasses
+      NamedFieldPuns
+      OverloadedRecordDot
+      RankNTypes
+      RecordWildCards
+      StandaloneDeriving
+      TemplateHaskell
+      TypeApplications
+      TypeFamilies
+      TypeOperators
+      TupleSections
+  ghc-options: -Wall -Wcompat -Widentities -Wincomplete-record-updates -Wincomplete-uni-patterns -Wmissing-export-lists -Wmissing-home-modules -Wpartial-fields -Wredundant-constraints -Wno-orphans -threaded -rtsopts -with-rtsopts=-N
+  build-depends:
+      aeson
+    , aoc
+    , base >=4.7 && <5
+    , containers
+    , mtl
+    , parsec
+    , vector
+  default-language: Haskell2010
+
+executable y2025d09
+  main-is: Main.hs
+  other-modules:
+      Paths_aoc
+  autogen-modules:
+      Paths_aoc
+  hs-source-dirs:
+      2025/day09
+  default-extensions:
+      BangPatterns
+      DataKinds
+      DeriveAnyClass
+      DeriveGeneric
+      DerivingStrategies
+      DuplicateRecordFields
+      FlexibleInstances
+      FlexibleContexts
+      LambdaCase
+      MultiParamTypeClasses
+      NamedFieldPuns
+      OverloadedRecordDot
+      RankNTypes
+      RecordWildCards
+      StandaloneDeriving
+      TemplateHaskell
+      TypeApplications
+      TypeFamilies
+      TypeOperators
+      TupleSections
+  ghc-options: -Wall -Wcompat -Widentities -Wincomplete-record-updates -Wincomplete-uni-patterns -Wmissing-export-lists -Wmissing-home-modules -Wpartial-fields -Wredundant-constraints -Wno-orphans -threaded -rtsopts -with-rtsopts=-N
+  build-depends:
+      aeson
+    , aoc
+    , base >=4.7 && <5
+    , containers
+    , mtl
+    , parsec
+    , vector
+  default-language: Haskell2010
+
+executable y2025d10
+  main-is: Main.hs
+  other-modules:
+      Paths_aoc
+  autogen-modules:
+      Paths_aoc
+  hs-source-dirs:
+      2025/day10
+  default-extensions:
+      BangPatterns
+      DataKinds
+      DeriveAnyClass
+      DeriveGeneric
+      DerivingStrategies
+      DuplicateRecordFields
+      FlexibleInstances
+      FlexibleContexts
+      LambdaCase
+      MultiParamTypeClasses
+      NamedFieldPuns
+      OverloadedRecordDot
+      RankNTypes
+      RecordWildCards
+      StandaloneDeriving
+      TemplateHaskell
+      TypeApplications
+      TypeFamilies
+      TypeOperators
+      TupleSections
+  ghc-options: -Wall -Wcompat -Widentities -Wincomplete-record-updates -Wincomplete-uni-patterns -Wmissing-export-lists -Wmissing-home-modules -Wpartial-fields -Wredundant-constraints -Wno-orphans -threaded -rtsopts -with-rtsopts=-N
+  build-depends:
+      aeson
+    , aoc
+    , base >=4.7 && <5
+    , containers
+    , mtl
+    , parsec
+    , vector
+  default-language: Haskell2010
+
+executable y2025d11
+  main-is: Main.hs
+  other-modules:
+      Paths_aoc
+  autogen-modules:
+      Paths_aoc
+  hs-source-dirs:
+      2025/day11
+  default-extensions:
+      BangPatterns
+      DataKinds
+      DeriveAnyClass
+      DeriveGeneric
+      DerivingStrategies
+      DuplicateRecordFields
+      FlexibleInstances
+      FlexibleContexts
+      LambdaCase
+      MultiParamTypeClasses
+      NamedFieldPuns
+      OverloadedRecordDot
+      RankNTypes
+      RecordWildCards
+      StandaloneDeriving
+      TemplateHaskell
+      TypeApplications
+      TypeFamilies
+      TypeOperators
+      TupleSections
+  ghc-options: -Wall -Wcompat -Widentities -Wincomplete-record-updates -Wincomplete-uni-patterns -Wmissing-export-lists -Wmissing-home-modules -Wpartial-fields -Wredundant-constraints -Wno-orphans -threaded -rtsopts -with-rtsopts=-N
+  build-depends:
+      aeson
+    , aoc
+    , base >=4.7 && <5
+    , containers
+    , mtl
+    , parsec
+    , vector
+  default-language: Haskell2010

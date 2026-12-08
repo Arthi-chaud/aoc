@@ -1,0 +1,8 @@
+resolver: lts-24.60 # GHC 9.10.3
+system-ghc: true
+packages:
+  - .
+
+extra-deps: []
+
+notify-if-nix-on-path: false

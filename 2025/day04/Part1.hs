@@ -1,7 +1,7 @@
 {-# LANGUAGE LambdaCase #-}
 {-# LANGUAGE ScopedTypeVariables #-}
 
-module Main where
+module Part1 where
 
 import Control.Monad (when)
 import Data.Functor

@@ -1,3 +1,8 @@
-# Advent of code 2025
+# Advent of code
 
-Using Haskell. Since challenges are quite short, I did not bother setting up cabal/stack projects
+Usage:
+
+```haskell
+stack run aoc:y2025d01
+```
+

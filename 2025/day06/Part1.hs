@@ -1,6 +1,6 @@
 {-# LANGUAGE LambdaCase #-}
 
-module Main where
+module Part1 where
 
 import Control.Arrow (Arrow (first))
 import Data.Char (isDigit, isSpace)

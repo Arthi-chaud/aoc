@@ -1,0 +1,102 @@
+# yaml-language-server: $schema=https://gist.githubusercontent.com/Arthi-chaud/3f1943dabae9ed25db814e47789a7947/raw/bbd946a9cb2d089546931db832ee0fe6c6c57eb1/hpack.schema.json
+name: aoc 
+version: 0.1.0.0
+github: "Arthi-chaud/aoc"
+license: BSD-3-Clause
+author: "Arthi-chaud"
+copyright: "2026 Arthi-chaud"
+
+dependencies:
+  - base >= 4.7 && < 5
+  - aeson
+  - containers
+  - mtl
+  - parsec
+  - vector
+
+x-day: &day-base
+    ghc-options:
+      - -threaded
+      - -rtsopts
+      - -with-rtsopts=-N
+    dependencies:
+      - aoc
+    main: Main.hs
+
+
+executables:
+  y2025d01:
+    <<: *day-base
+    source-dirs: 2025/day01
+  y2025d02:
+    <<: *day-base
+    source-dirs: 2025/day02
+  y2025d03:
+    <<: *day-base
+    source-dirs: 2025/day03
+  y2025d04:
+    <<: *day-base
+    source-dirs: 2025/day04
+    main: Part2.hs
+  y2025d05:
+    <<: *day-base
+    source-dirs: 2025/day05
+  y2025d06:
+    <<: *day-base
+    source-dirs: 2025/day06
+    main: Part2.hs
+  y2025d07:
+    <<: *day-base
+    source-dirs: 2025/day07
+  y2025d08:
+    <<: *day-base
+    source-dirs: 2025/day08
+  y2025d09:
+    <<: *day-base
+    source-dirs: 2025/day09
+  y2025d10:
+    <<: *day-base
+    source-dirs: 2025/day10
+  y2025d11:
+    <<: *day-base
+    source-dirs: 2025/day11
+
+
+library:
+  source-dirs: common/
+  dependencies: []
+
+ghc-options:
+  - -Wall
+  - -Wcompat
+  - -Widentities
+  - -Wincomplete-record-updates
+  - -Wincomplete-uni-patterns
+  - -Wmissing-export-lists
+  - -Wmissing-home-modules
+  - -Wpartial-fields
+  - -Wredundant-constraints
+  - -Wno-orphans
+
+default-extensions:
+  - BangPatterns
+  - DataKinds
+  - DeriveAnyClass
+  - DeriveGeneric
+  - DerivingStrategies
+  - DuplicateRecordFields
+  - FlexibleInstances
+  - FlexibleContexts
+  - LambdaCase
+  - MultiParamTypeClasses
+  - NamedFieldPuns
+  - OverloadedRecordDot
+  - RankNTypes
+  - RecordWildCards
+  - StandaloneDeriving
+  - TemplateHaskell
+  - TypeApplications
+  - TypeFamilies
+  - TypeOperators
+  - TupleSections
+
