@@ -45,6 +45,10 @@ executables:
     <<: *day-base
     source-dirs: 2026/day06
 
+  y2026d07:
+    <<: *day-base
+    source-dirs: 2026/day07
+
   y2025d01:
     <<: *day-base
     source-dirs: 2025/day01

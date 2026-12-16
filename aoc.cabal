@@ -737,3 +737,43 @@ executable y2026d06
     , parsec
     , vector
   default-language: Haskell2010
+
+executable y2026d07
+  main-is: Main.hs
+  other-modules:
+      Paths_aoc
+  autogen-modules:
+      Paths_aoc
+  hs-source-dirs:
+      2026/day07
+  default-extensions:
+      BangPatterns
+      DataKinds
+      DeriveAnyClass
+      DeriveGeneric
+      DerivingStrategies
+      DuplicateRecordFields
+      FlexibleInstances
+      FlexibleContexts
+      LambdaCase
+      MultiParamTypeClasses
+      NamedFieldPuns
+      OverloadedRecordDot
+      RankNTypes
+      RecordWildCards
+      StandaloneDeriving
+      TemplateHaskell
+      TypeApplications
+      TypeFamilies
+      TypeOperators
+      TupleSections
+  ghc-options: -Wall -Wcompat -Widentities -Wincomplete-record-updates -Wincomplete-uni-patterns -Wmissing-export-lists -Wmissing-home-modules -Wpartial-fields -Wredundant-constraints -Wno-orphans -threaded -rtsopts -with-rtsopts=-N
+  build-depends:
+      aeson
+    , aoc
+    , base >=4.7 && <5
+    , containers
+    , mtl
+    , parsec
+    , vector
+  default-language: Haskell2010
